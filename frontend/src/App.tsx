@@ -148,7 +148,17 @@ export const App: React.FC = () => {
           await Promise.all([
             loadDevices(),
             checkPendingVerification(),
-            api.getMyLateEntries().then(setLateEntries).catch(() => []),
+            // Keep the student's own presence status (INSIDE/OUTSIDE) in sync with the database
+api.getMyStudentProfile()
+  .then((res) => {
+    const fresh = res.student?.currentStatus;
+    if (fresh) {
+      setUser((prev) =>
+        prev && prev.currentStatus !== fresh ? { ...prev, currentStatus: fresh } : prev
+      );
+    }
+  })
+  .catch(() => {}),
           ]);
         }
 
