@@ -47,7 +47,7 @@ async function seedDatabase() {
     // 3. Create Hall
     console.log('[Seed] Creating primary residential hall...');
     const hall = await Hall.create({
-      name: 'Pritilata Waddedar Female Residential Hall',
+      name: 'Gonotontro Hall',
       code: 'PWH',
       gender: 'FEMALE',
       capacity: 650,

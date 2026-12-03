@@ -223,7 +223,7 @@ describe('SHASMS Authentication & Server-Enforced RBAC Test Suite', () => {
           email: `newwarden_${uniqueSuffix}@hall.edu`,
           password: 'securePassword123',
           role: 'WARDEN',
-          hallName: 'Pritilata Waddedar Female Hall',
+          hallName: 'Gonotontro Hall',
           phoneNumber: '+8801911999999',
         });
 

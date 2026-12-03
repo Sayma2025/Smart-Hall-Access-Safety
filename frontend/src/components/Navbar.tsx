@@ -67,7 +67,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               </div>
               <p className="text-xs text-slate-400 hidden sm:flex items-center gap-1">
                 <Building2 className="w-3 h-3 text-hall-400" />
-                Pritilata Waddedar Female Residential Hall
+                Gonotontro Hall
               </p>
             </div>
           </div>

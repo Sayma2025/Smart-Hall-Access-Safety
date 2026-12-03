@@ -66,7 +66,7 @@ describe('SHASMS Student, Hall, Room & Gate Management Test Suite', () => {
         .set('Authorization', `Bearer ${adminToken}`)
         .send({
           name: 'Another Hall Name',
-          code: 'PWH', // Already belongs to Pritilata Waddedar Hall
+          code: 'PWH', // Already belongs to Gonotontro Hall
           capacity: 400,
           curfewTime: '20:00',
         });

@@ -64,7 +64,7 @@ const UserSchema = new Schema<IUser>(
     },
     hallName: {
       type: String,
-      default: 'Pritilata Waddedar Female Hall',
+      default: 'Gonotontro Hall',
       trim: true,
     },
     hallId: {

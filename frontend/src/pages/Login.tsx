@@ -147,7 +147,7 @@ export const Login: React.FC<LoginProps> = ({ onLoginSuccess }) => {
             Smart Hall Access & Safety
           </h1>
           <p className="text-xs sm:text-sm text-slate-400">
-            Pritilata Waddedar Female Residential Hall • University Portal
+            Gonotontro Hall • University Portal
           </p>
         </div>
 

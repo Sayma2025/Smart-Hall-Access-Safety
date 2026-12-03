@@ -613,7 +613,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 Curfew Compliance Notice
               </h4>
               <p className="text-xs text-slate-300 leading-relaxed">
-                All residents must return to Pritilata Waddedar Hall before <strong>8:00 PM</strong>. Any entry past 8:00 PM requires justification and triggers an automatic late flag requiring Warden review.
+                All residents must return to Gonotontro Hall before <strong>8:00 PM</strong>. Any entry past 8:00 PM requires justification and triggers an automatic late flag requiring Warden review.
               </p>
             </div>
 

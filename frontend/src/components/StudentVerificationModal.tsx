@@ -183,7 +183,7 @@ export const StudentVerificationModal: React.FC<StudentVerificationModalProps> =
               <h3 className="font-extrabold text-white text-base">
                 {isGateStaff ? 'Gate Security Verification Terminal' : 'Student Resident Dossier'}
               </h3>
-              <p className="text-xs text-slate-400">Pritilata Waddedar Female Residential Hall</p>
+              <p className="text-xs text-slate-400">Gonotontro Hall</p>
             </div>
           </div>
           <button

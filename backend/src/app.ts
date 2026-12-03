@@ -44,7 +44,7 @@ export const createApp = (): Application => {
   // Global rate limiter: 300 requests per 5 minutes per IP
   const globalLimiter = createRateLimiter({
     windowMs: 5 * 60 * 1000,
-    max: 300,
+    max: Number(process.env.RATE_LIMIT_MAX) || 1500,
     message: 'Global rate limit exceeded. Please slow down.',
   });
   app.use(globalLimiter);

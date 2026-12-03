@@ -51,7 +51,7 @@ export const getHalls = async (_req: Request, res: Response): Promise<void> => {
         halls: [
           {
             _id: 'mock_hall_1',
-            name: 'Pritilata Waddedar Female Residential Hall',
+            name: 'Gonotontro Hall',
             code: 'PWH',
             gender: 'FEMALE',
             capacity: 500,

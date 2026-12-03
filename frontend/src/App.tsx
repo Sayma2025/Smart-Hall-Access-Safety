@@ -218,8 +218,7 @@ api.getMyStudentProfile()
 
   useEffect(() => {
     loadData();
-    const interval = setInterval(loadData, 8000);
-
+    const interval = setInterval(loadData, 15000);
     const handleSessionExpired = () => {
       setUser(null);
       setToken(null);

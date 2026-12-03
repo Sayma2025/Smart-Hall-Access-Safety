@@ -342,9 +342,11 @@ export const api = {
     action: 'APPROVE' | 'REJECT',
     wardenDecisionNote?: string
   ): Promise<{ message: string; lateEntry: LateEntryRequest }> => {
+        // Backend expects `status: 'APPROVED' | 'REJECTED'`
+    const status = action === 'APPROVE' ? 'APPROVED' : 'REJECTED';
     return await request(`/late-entries/${id}/review`, {
       method: 'PATCH',
-      body: JSON.stringify({ action, wardenDecisionNote }),
+      body: JSON.stringify({ status, wardenDecisionNote }),
     });
   },
 

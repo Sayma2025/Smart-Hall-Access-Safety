@@ -1,6 +1,6 @@
 # Smart Hall Access & Safety Management System (SHASMS)
 
-**SHASMS** is an enterprise-grade, university Residential Hall Access & Safety Progressive Web Application (PWA) built for **Pritilata Waddedar Female Residential Hall**. It replaces manual logbooks with a cryptographic, role-based system for gate access verification, curfew policy tracking, advance late-entry permissions, multi-day leave management, and real-time emergency SOS assistance.
+**SHASMS** is an enterprise-grade, university Residential Hall Access & Safety Progressive Web Application (PWA) built for **Gonotontro Hall**. It replaces manual logbooks with a cryptographic, role-based system for gate access verification, curfew policy tracking, advance late-entry permissions, multi-day leave management, and real-time emergency SOS assistance.
 
 ---
 
@@ -206,7 +206,7 @@ CLIENT_URL=http://localhost:5173
 **`frontend/.env`:**
 ```ini
 VITE_API_BASE_URL=http://localhost:5000/api/v1
-VITE_HALL_NAME="Pritilata Waddedar Female Residential Hall"
+VITE_HALL_NAME="Gonotontro Hall"
 VITE_CURFEW_HOUR="20:00"
 ```
 
@@ -298,7 +298,7 @@ npm --prefix backend test
    - **Output Directory:** `dist`
 3. Set Environment Variables in Vercel:
    - `VITE_API_BASE_URL`: `https://your-backend.onrender.com/api/v1`
-   - `VITE_HALL_NAME`: `Pritilata Waddedar Female Residential Hall`
+   - `VITE_HALL_NAME`: `Gonotontro Hall`
    - `VITE_CURFEW_HOUR`: `20:00`
 4. The included `frontend/vercel.json` automatically ensures client-side routes redirect cleanly to `index.html`.
 
