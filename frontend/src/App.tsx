@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { Dashboard } from './pages/Dashboard';
 import { Login } from './pages/Login';
@@ -30,6 +30,7 @@ import {
   User,
 } from './types';
 import { ShieldCheck, Info } from 'lucide-react';
+import { playSosAlarm } from './services/alarm';
 
 export const App: React.FC = () => {
   const [user, setUser] = useState<User | null>(getCurrentUser());
@@ -40,6 +41,8 @@ export const App: React.FC = () => {
   const [logs, setLogs] = useState<AccessLog[]>([]);
   const [leaves, setLeaves] = useState<LeaveRequest[]>([]);
   const [alerts, setAlerts] = useState<EmergencyAlert[]>([]);
+  const seenAlertIds = useRef<Set<string>>(new Set());
+  const alertsInitForUser = useRef<string | null>(null);
   const [lateEntries, setLateEntries] = useState<LateEntryRequest[]>([]);
   const [managedUsers, setManagedUsers] = useState<ManagedUser[]>([]);
 
@@ -143,6 +146,24 @@ export const App: React.FC = () => {
         setLogs(logsData);
         setLeaves(leavesData);
         setAlerts(alertsData);
+                // Staff: sound the siren when a NEW active SOS alert arrives
+        if (user.role !== 'STUDENT') {
+          const activeNow = alertsData.filter((a) => a.status === 'ACTIVE');
+          if (alertsInitForUser.current !== user.id) {
+            alertsInitForUser.current = user.id;
+            seenAlertIds.current = new Set(activeNow.map((a) => a._id));
+          } else {
+            const fresh = activeNow.filter((a) => !seenAlertIds.current.has(a._id));
+            if (fresh.length > 0) {
+              playSosAlarm();
+              const a = fresh[0];
+              showNotification(
+                `🚨 NEW SOS ALERT: ${a.alertType} at ${a.location} (${a.resident?.fullName || 'Resident'})`
+              );
+              fresh.forEach((f) => seenAlertIds.current.add(f._id));
+            }
+          }
+        }
 
         if (user.role === 'STUDENT') {
           await Promise.all([
