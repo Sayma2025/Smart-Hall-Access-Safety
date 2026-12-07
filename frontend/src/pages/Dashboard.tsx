@@ -546,62 +546,6 @@ export const Dashboard: React.FC<DashboardProps> = ({
 
           {/* Student Actions & Policies */}
           <div className="lg:col-span-2 space-y-4">
-            <div className="bg-slate-900/80 p-5 rounded-3xl border border-slate-800 shadow-xl space-y-4">
-              <h3 className="font-bold text-white text-base flex items-center gap-2">
-                <Calendar className="w-4 h-4 text-hall-400" />
-                Quick Student Actions
-              </h3>
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
-                {onOpenDeviceModal && (
-                  <button
-                    onClick={onOpenDeviceModal}
-                    className="p-4 bg-slate-800/60 hover:bg-slate-800 border border-slate-700 rounded-2xl text-left transition hover:border-emerald-500/50"
-                  >
-                    <Smartphone className="w-5 h-5 text-emerald-400 mb-2" />
-                    <h4 className="font-bold text-white text-sm">Passkey Devices</h4>
-                    <p className="text-xs text-slate-400 mt-1">
-                      Manage cryptographic enrolled hardware for gate passage
-                    </p>
-                  </button>
-                )}
-
-                {onOpenLateEntryModal && (
-                  <button
-                    onClick={onOpenLateEntryModal}
-                    className="p-4 bg-slate-800/60 hover:bg-slate-800 border border-slate-700 rounded-2xl text-left transition hover:border-amber-500/50"
-                  >
-                    <Clock className="w-5 h-5 text-amber-400 mb-2" />
-                    <h4 className="font-bold text-white text-sm">Advance Late Entry</h4>
-                    <p className="text-xs text-slate-400 mt-1">
-                      Apply for authorized post-8:00 PM entry permission
-                    </p>
-                  </button>
-                )}
-
-                <button
-                  onClick={onOpenLeaveModal}
-                  className="p-4 bg-slate-800/60 hover:bg-slate-800 border border-slate-700 rounded-2xl text-left transition hover:border-hall-500/50"
-                >
-                  <PlusCircle className="w-5 h-5 text-hall-400 mb-2" />
-                  <h4 className="font-bold text-white text-sm">Apply for Hall Leave</h4>
-                  <p className="text-xs text-slate-400 mt-1">
-                    Multi-day leave application with verified guardian consent
-                  </p>
-                </button>
-
-                <button
-                  onClick={onOpenSOS}
-                  className="p-4 bg-red-950/30 hover:bg-red-950/50 border border-red-800/60 rounded-2xl text-left transition"
-                >
-                  <ShieldAlert className="w-5 h-5 text-red-400 mb-2 animate-pulse" />
-                  <h4 className="font-bold text-red-300 text-sm">Trigger Emergency SOS</h4>
-                  <p className="text-xs text-slate-400 mt-1">
-                    Instantly broadcast your room location to on-duty staff
-                  </p>
-                </button>
-              </div>
-            </div>
-
             <div className="bg-slate-900/80 p-5 rounded-3xl border border-slate-800 shadow-xl space-y-2">
               <h4 className="font-bold text-amber-300 text-sm flex items-center gap-2">
                 <Clock className="w-4 h-4" />
