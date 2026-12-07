@@ -40,3 +40,6 @@
 .animate-pulse-sos {
   animation: pulse-emergency 2s infinite ease-in-out;
 }
+
+.animate-pulse-sos { animation: none !important; }
+.bg-red-600.animate-pulse { animation: none !important; }
