@@ -44,9 +44,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* Logo & Hall Branding */}
           <div className="flex items-center space-x-3">
             <div className="relative">
-              <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-gradient-to-br from-hall-500 to-hall-700 flex items-center justify-center shadow-glow-primary border border-hall-400/30">
-                <Shield className="w-6 h-6 text-white" />
-              </div>
+              <img src="/pust-logo.png" alt="PUST Logo" className="h-10 sm:h-12 w-auto object-contain rounded-lg bg-white p-1" />
               {activeSosCount > 0 && (
                 <span className="absolute -top-1 -right-1 flex h-4 w-4">
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
