@@ -540,12 +540,7 @@ export const Dashboard: React.FC<DashboardProps> = ({
                 </div>
               </div>
 
-              <div className="bg-white p-3 rounded-2xl w-32 h-32 mx-auto flex items-center justify-center shadow-lg">
-                <QrCode className="w-28 h-28 text-slate-900" />
-              </div>
-              <p className="text-[10px] text-center text-slate-400">
-                Present this QR code to Main Gate staff for instant entry/exit scan
-              </p>
+              
             </div>
           </div>
 
